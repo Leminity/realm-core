@@ -16,6 +16,9 @@
  *
  **************************************************************************/
 
+// Modified by the Leminity maintenance fork from upstream Realm Core.
+// Includes the page-size portability backport from upstream commit c97091234d40efaaaf7d8d8349eb3c97012f6c9b.
+
 #ifndef REALM_ALLOC_HPP
 #define REALM_ALLOC_HPP
 
